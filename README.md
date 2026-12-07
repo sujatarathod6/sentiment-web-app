@@ -1,1 +1,2 @@
-# sentiment-web-app
+# Sentiment Analysis Web App
+Built with Python + Streamlit
