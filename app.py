@@ -37,7 +37,6 @@ def load_model():
         labels.append(label)
     # extra real review examples taaki stupid, foolish, happy jaise words bhi seekhe
     extra = [
-            extra = [
         ("i am very happy love this great amazing excellent", 1),
         ("best movie ever wonderful fantastic love it", 1),
         ("this is awesome brilliant superb performance", 1),
@@ -88,7 +87,6 @@ def load_model():
         ("stupid question foolish answer bad", 0),
         ("worst teacher boring and useless class", 0),
         ("terrible food awful taste hate it", 0),
-    ]
     ]
     for t,l in extra:
         texts.append(clean_text(t))
